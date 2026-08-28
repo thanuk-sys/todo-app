@@ -1,0 +1,138 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#153677,#4e085f);
+    padding:20px;
+}
+
+.container{
+    width:100%;
+    max-width:500px;
+}
+
+.todo-app{
+    background:#fff;
+    padding:40px 30px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.todo-app h2{
+    text-align:center;
+    color:#153677;
+    margin-bottom:25px;
+}
+
+.row{
+    display:flex;
+    gap:10px;
+    margin-bottom:25px;
+}
+
+.row input{
+    flex:1;
+    padding:14px;
+    border:none;
+    outline:none;
+    border-radius:8px;
+    background:#f1f1f1;
+    font-size:16px;
+}
+
+.row button{
+    padding:14px 22px;
+    border:none;
+    border-radius:8px;
+    background:#ff5945;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+    transition:0.3s;
+}
+
+.row button:hover{
+    background:#e14a38;
+}
+
+#list-container li{
+    list-style:none;
+    background:#f7f7f7;
+    padding:15px;
+    border-radius:10px;
+    margin-bottom:12px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.task-text{
+    font-size:17px;
+    color:#333;
+    word-break:break-word;
+}
+
+.actions{
+    display:flex;
+    gap:10px;
+}
+
+.edit-btn{
+    background:#4CAF50;
+    color:white;
+    border:none;
+    padding:8px 14px;
+    border-radius:5px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.edit-btn:hover{
+    background:#3d9441;
+}
+
+.delete-btn{
+    background:#ff5945;
+    color:white;
+    border:none;
+    padding:8px 14px;
+    border-radius:5px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.delete-btn:hover{
+    background:#e14a38;
+}
+
+@media(max-width:500px){
+
+    .row{
+        flex-direction:column;
+    }
+
+    .row button{
+        width:100%;
+    }
+
+    #list-container li{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:10px;
+    }
+
+    .actions{
+        width:100%;
+        justify-content:flex-end;
+    }
+}
